@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Katalog Rumah Premium</title>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f1f1f1;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding: 12px;
+    }
+
+    .item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+    }
+
+    .item img {
+      width: 100%;
+      display: block;
+      transition: 0.4s;
+    }
+
+    .item:hover img {
+      transform: scale(1.05);
+    }
+
+    .icon-btn {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 16px;
+      backdrop-filter: blur(6px);
+      transition: 0.3s;
+    }
+
+    .icon-btn:hover {
+      background: #25D366;
+      transform: scale(1.1);
+    }
+
+    .bl { bottom: 10px; left: 10px; }
+    .center { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+    .top { top: 10px; left: 50%; transform: translateX(-50%); }
+    .bottom { bottom: 10px; left: 50%; transform: translateX(-50%); }
+
+    .text-btn {
+      position: absolute;
+      padding: 6px 12px;
+      font-size: 12px;
+      border-radius: 20px;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      text-decoration: none;
+      backdrop-filter: blur(6px);
+      transition: 0.3s;
+    }
+
+    .text-btn:hover {
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- 1 -->
+  <div class="item">
+    <img src="1.PNG">
+  </div>
+
+  <!-- 2 -->
+  <div class="item">
+    <img src="2.PNG">
+    <a href="https://wa.me/6285821561183" class="icon-btn bl">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- 3 -->
+  <div class="item">
+    <img src="3.PNG">
+    <a href="https://wa.me/6285821561183" class="icon-btn bl">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- 4 -->
+  <div class="item">
+    <img src="4.PNG">
+    <a href="https://wa.me/6285821561183" class="icon-btn bl">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- 5 -->
+  <div class="item">
+    <img src="5.PNG">
+    <a href="https://wa.me/6285821561183" class="icon-btn bl">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- 6 -->
+  <div class="item">
+    <img src="6.PNG">
+  </div>
+
+  <!-- 7 -->
+  <div class="item">
+    <img src="7.PNG">
+  </div>
+
+  <!-- 8 -->
+  <div class="item">
+    <img src="8.PNG">
+
+    <a href="https://maps.app.goo.gl/M47z79vi5qCzrpHB8?g_st=ic" class="text-btn top">
+      📍 Maps
+    </a>
+
+    <a href="https://wa.me/6285821561183" class="icon-btn center">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://drive.google.com/drive/folders/1kpbYqx5BvFB6U00fuWbhQy-2QM4Vek2f" class="text-btn bottom">
+      📁 Portofolio
+    </a>
+  </div>
+
+  <!-- 9 -->
+  <div class="item">
+    <img src="9.PNG">
+  </div>
+
+</div>
+
+</body>
+</html>
